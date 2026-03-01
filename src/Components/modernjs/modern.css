@@ -1,0 +1,32 @@
+.calculator{
+border: 5px solid black;
+border-radius: 8px;
+padding: 20px;
+margin: auto;
+width:350px;
+text-align: center;
+background-color:rgb(12, 152, 124);
+}
+input{
+border: 3px solid black;
+border-radius: 5px;
+font-family:'Times New Roman';
+margin: 20px;
+font-size: 20px;
+}
+.buttons{
+font-size: 15px;
+text-align: center;
+}
+.buttons button{
+border: 2px solid blue;
+border-radius: 8px;
+width: 18%;
+padding: 8px;
+margin: 10px;
+}
+.buttons button:hover{
+transform: translateY(-4px) scale(1.05);
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+background-color: #5fe0c0;
+}
